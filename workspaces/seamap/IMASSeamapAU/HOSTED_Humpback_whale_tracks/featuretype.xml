@@ -1,7 +1,7 @@
 <featureType>
   <id>FeatureTypeInfoImpl-699cca83:19f26c74f60:33dd</id>
-  <name>Humpback_whale_tracks</name>
-  <nativeName>KIOSK_tracks_humpback_whales</nativeName>
+  <name>HOSTED_Humpback_whale_tracks</name>
+  <nativeName>HOSTED_Humpback_whale_tracks</nativeName>
   <namespace>
     <id>NamespaceInfoImpl-513dc49c:1562676d393:-5689</id>
   </namespace>
@@ -36,6 +36,7 @@
   </latLonBoundingBox>
   <projectionPolicy>FORCE_DECLARED</projectionPolicy>
   <enabled>true</enabled>
+  <advertised>false</advertised>
   <metadata>
     <entry key="cacheAgeMax">3600</entry>
     <entry key="cachingEnabled">true</entry>
