@@ -14,16 +14,10 @@
         <Rule>
           <Title>  Novice</Title>
           <ogc:Filter>
-            <ogc:And>
-                <ogc:PropertyIsEqualTo>
-                  <ogc:PropertyName>difficulty_level</ogc:PropertyName>
-                  <ogc:Literal>novice</ogc:Literal>
-                </ogc:PropertyIsEqualTo>
-                <ogc:PropertyIsEqualTo>
-                  <ogc:PropertyName>inclusion</ogc:PropertyName>
-                  <ogc:Literal>included</ogc:Literal>
-                </ogc:PropertyIsEqualTo>        
-            </ogc:And>
+            <ogc:PropertyIsEqualTo>
+              <ogc:PropertyName>difficulty_level</ogc:PropertyName>
+              <ogc:Literal>novice</ogc:Literal>
+            </ogc:PropertyIsEqualTo>     
           </ogc:Filter>
           <PointSymbolizer>
             <Graphic><Mark><WellKnownName>circle</WellKnownName>
@@ -56,16 +50,10 @@
         <Rule>
           <Title>  Moderate</Title>
           <ogc:Filter>
-            <ogc:And>
-                <ogc:PropertyIsEqualTo>
-                  <ogc:PropertyName>difficulty_level</ogc:PropertyName>
-                  <ogc:Literal>moderate</ogc:Literal>
-                </ogc:PropertyIsEqualTo>
-                <ogc:PropertyIsEqualTo>
-                  <ogc:PropertyName>inclusion</ogc:PropertyName>
-                  <ogc:Literal>included</ogc:Literal>
-                </ogc:PropertyIsEqualTo>        
-            </ogc:And>
+            <ogc:PropertyIsEqualTo>
+              <ogc:PropertyName>difficulty_level</ogc:PropertyName>
+              <ogc:Literal>moderate</ogc:Literal>
+            </ogc:PropertyIsEqualTo>      
           </ogc:Filter>
           <PointSymbolizer>
             <Graphic><Mark><WellKnownName>circle</WellKnownName>
@@ -98,16 +86,10 @@
         <Rule>
           <Title>  Expert</Title>
           <ogc:Filter>
-            <ogc:And>
-                <ogc:PropertyIsEqualTo>
-                  <ogc:PropertyName>difficulty_level</ogc:PropertyName>
-                  <ogc:Literal>expert</ogc:Literal>
-                </ogc:PropertyIsEqualTo>
-                <ogc:PropertyIsEqualTo>
-                  <ogc:PropertyName>inclusion</ogc:PropertyName>
-                  <ogc:Literal>included</ogc:Literal>
-                </ogc:PropertyIsEqualTo>        
-            </ogc:And>
+            <ogc:PropertyIsEqualTo>
+              <ogc:PropertyName>difficulty_level</ogc:PropertyName>
+              <ogc:Literal>expert</ogc:Literal>
+            </ogc:PropertyIsEqualTo>
           </ogc:Filter>
           <PointSymbolizer>
             <Graphic><Mark><WellKnownName>circle</WellKnownName>
@@ -133,6 +115,31 @@
             <Graphic><Mark><WellKnownName>circle</WellKnownName>
               <Fill><CssParameter name="fill">#FFD0A6</CssParameter><CssParameter name="fill-opacity">0.95</CssParameter></Fill>
             </Mark><Size>4</Size></Graphic>
+          </PointSymbolizer>
+        </Rule>
+        
+        <Rule>
+          <Title>No imagery</Title>
+          <ogc:Filter>
+            <ogc:PropertyIsNull>
+              <ogc:PropertyName>difficulty_level</ogc:PropertyName>
+            </ogc:PropertyIsNull>      
+          </ogc:Filter>
+          <PointSymbolizer>
+            <Graphic>
+                <Mark>
+                    <WellKnownName>circle</WellKnownName>
+                    <Fill>
+                        <CssParameter name="fill">#666666</CssParameter>
+                        <CssParameter name="fill-opacity">0.6</CssParameter>
+                    </Fill>
+                    <Stroke>
+                        <CssParameter name="stroke">#666666</CssParameter>
+                        <CssParameter name="stroke-width">0.5</CssParameter>                        
+                    </Stroke>                    
+                </Mark>
+                <Size>5</Size>
+             </Graphic>
           </PointSymbolizer>
         </Rule>
 
