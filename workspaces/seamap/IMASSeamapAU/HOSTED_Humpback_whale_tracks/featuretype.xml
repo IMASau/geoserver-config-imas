@@ -1,11 +1,11 @@
 <featureType>
   <id>FeatureTypeInfoImpl-699cca83:19f26c74f60:33dd</id>
   <name>HOSTED_Humpback_whale_tracks</name>
-  <nativeName>HOSTED_Humpback_whale_tracks</nativeName>
+  <nativeName>HOSTED_RAATD_humpback_whale_tracks</nativeName>
   <namespace>
     <id>NamespaceInfoImpl-513dc49c:1562676d393:-5689</id>
   </namespace>
-  <title>Humpback whale migration tracks</title>
+  <title>Humpback whale migration tracks (SCAR RAATD)</title>
   <keywords>
     <string>features</string>
     <string>KIOSK_tracks_humpback_whales</string>
