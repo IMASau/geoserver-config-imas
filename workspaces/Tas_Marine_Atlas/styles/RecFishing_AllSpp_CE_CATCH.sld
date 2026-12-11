@@ -82,9 +82,9 @@
           </PolygonSymbolizer>
         </Rule>
 
-        <!-- 5,000 - 20,000 -->
+        <!-- 5,000 - 15,000 -->
         <Rule>
-          <Title>&gt;5,000 - 20,000</Title>
+          <Title>&gt;5,000 - 15,000</Title>
           <ogc:Filter>
             <ogc:And>
               <ogc:PropertyIsGreaterThan>
@@ -93,7 +93,7 @@
               </ogc:PropertyIsGreaterThan>
               <ogc:PropertyIsLessThanOrEqualTo>
                 <ogc:PropertyName>Value</ogc:PropertyName>
-                <ogc:Literal>20000</ogc:Literal>
+                <ogc:Literal>15000</ogc:Literal>
               </ogc:PropertyIsLessThanOrEqualTo>
             </ogc:And>
           </ogc:Filter>
@@ -108,18 +108,18 @@
           </PolygonSymbolizer>
         </Rule>
 
-        <!-- 20,000 - 50,000 -->
+        <!-- 15,000 - 40,000 -->
         <Rule>
-          <Title>&gt;20,000 - 50,000</Title>
+          <Title>&gt;15,000 - 40,000</Title>
           <ogc:Filter>
             <ogc:And>
               <ogc:PropertyIsGreaterThan>
                 <ogc:PropertyName>Value</ogc:PropertyName>
-                <ogc:Literal>20000</ogc:Literal>
+                <ogc:Literal>15000</ogc:Literal>
               </ogc:PropertyIsGreaterThan>
               <ogc:PropertyIsLessThanOrEqualTo>
                 <ogc:PropertyName>Value</ogc:PropertyName>
-                <ogc:Literal>50000</ogc:Literal>
+                <ogc:Literal>40000</ogc:Literal>
               </ogc:PropertyIsLessThanOrEqualTo>
             </ogc:And>
           </ogc:Filter>
@@ -134,18 +134,18 @@
           </PolygonSymbolizer>
         </Rule>
 
-        <!-- 50,000 - 100,000 -->
+        <!-- 40,000 - 110,000 -->
         <Rule>
-          <Title>&gt;50,000 - 100,000</Title>
+          <Title>&gt;40,000 - 120,000</Title>
           <ogc:Filter>
             <ogc:And>
               <ogc:PropertyIsGreaterThan>
                 <ogc:PropertyName>Value</ogc:PropertyName>
-                <ogc:Literal>50000</ogc:Literal>
+                <ogc:Literal>40000</ogc:Literal>
               </ogc:PropertyIsGreaterThan>
               <ogc:PropertyIsLessThanOrEqualTo>
                 <ogc:PropertyName>Value</ogc:PropertyName>
-                <ogc:Literal>100000</ogc:Literal>
+                <ogc:Literal>120000</ogc:Literal>
               </ogc:PropertyIsLessThanOrEqualTo>
             </ogc:And>
           </ogc:Filter>
@@ -160,18 +160,18 @@
           </PolygonSymbolizer>
         </Rule>
 
-        <!-- 100,000 - 200,000 -->
+        <!-- 120,000 - 230,000 -->
         <Rule>
-          <Title>&gt;100,000 - 200,000</Title>
+          <Title>&gt;120,000 - 230,000</Title>
           <ogc:Filter>
             <ogc:And>
               <ogc:PropertyIsGreaterThan>
                 <ogc:PropertyName>Value</ogc:PropertyName>
-                <ogc:Literal>100000</ogc:Literal>
+                <ogc:Literal>120000</ogc:Literal>
               </ogc:PropertyIsGreaterThan>
               <ogc:PropertyIsLessThanOrEqualTo>
                 <ogc:PropertyName>Value</ogc:PropertyName>
-                <ogc:Literal>200000</ogc:Literal>
+                <ogc:Literal>230000</ogc:Literal>
               </ogc:PropertyIsLessThanOrEqualTo>
             </ogc:And>
           </ogc:Filter>
@@ -186,13 +186,13 @@
           </PolygonSymbolizer>
         </Rule>
 
-        <!-- Greater than 200,000 -->
+        <!-- Greater than 240,000 -->
         <Rule>
-          <Title>&gt;200,000</Title>
+          <Title>&gt;240,000</Title>
           <ogc:Filter>
             <ogc:PropertyIsGreaterThan>
               <ogc:PropertyName>Value</ogc:PropertyName>
-              <ogc:Literal>200000</ogc:Literal>
+              <ogc:Literal>220000</ogc:Literal>
             </ogc:PropertyIsGreaterThan>
           </ogc:Filter>
           <PolygonSymbolizer>
