@@ -147,7 +147,7 @@
         </Rule>
 
         <Rule>
-          <Title>&gt;40,000 - 110,000</Title>
+          <Title>&gt;40,000 - 100,000</Title>
           <ogc:Filter>
             <ogc:And>
               <ogc:PropertyIsGreaterThan>
@@ -156,7 +156,7 @@
               </ogc:PropertyIsGreaterThan>
               <ogc:PropertyIsLessThanOrEqualTo>
                 <ogc:PropertyName>Value</ogc:PropertyName>
-                <ogc:Literal>110000</ogc:Literal>
+                <ogc:Literal>100000</ogc:Literal>
               </ogc:PropertyIsLessThanOrEqualTo>
               <ogc:PropertyIsEqualTo>
                 <ogc:PropertyName>Metric</ogc:PropertyName>
@@ -176,12 +176,12 @@
         </Rule>
 
         <Rule>
-          <Title>&gt;110,000 - 220,000</Title>
+          <Title>&gt;100,000 - 220,000</Title>
           <ogc:Filter>
             <ogc:And>
               <ogc:PropertyIsGreaterThan>
                 <ogc:PropertyName>Value</ogc:PropertyName>
-                <ogc:Literal>110000</ogc:Literal>
+                <ogc:Literal>100000</ogc:Literal>
               </ogc:PropertyIsGreaterThan>
               <ogc:PropertyIsLessThanOrEqualTo>
                 <ogc:PropertyName>Value</ogc:PropertyName>
@@ -210,7 +210,7 @@
             <ogc:And>
               <ogc:PropertyIsGreaterThan>
                 <ogc:PropertyName>Value</ogc:PropertyName>
-                <ogc:Literal>240000</ogc:Literal>
+                <ogc:Literal>220000</ogc:Literal>
               </ogc:PropertyIsGreaterThan>
               <ogc:PropertyIsEqualTo>
                 <ogc:PropertyName>Metric</ogc:PropertyName>

@@ -5,7 +5,7 @@
   <namespace>
     <id>NamespaceInfoImpl--492f85e9:17f900e0339:504e</id>
   </namespace>
-  <title>Recreational Fishing by GP reporting block: all other species</title>
+  <title>Recreational Fishing by General Purpose reporting block: Catch &amp; Effort</title>
   <keywords>
     <string>features</string>
     <string>VW_RecFishing_AllSpp_RegionGP</string>
@@ -36,6 +36,9 @@
   </latLonBoundingBox>
   <projectionPolicy>FORCE_DECLARED</projectionPolicy>
   <enabled>true</enabled>
+  <metadata>
+    <entry key="cachingEnabled">false</entry>
+  </metadata>
   <store class="dataStore">
     <id>DataStoreInfoImpl-70cd8c1d:17fd247d26b:-8000</id>
   </store>
