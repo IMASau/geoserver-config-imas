@@ -1,11 +1,11 @@
 <featureType>
   <id>FeatureTypeInfoImpl-76a728da:1a17affe1c6:6597</id>
   <name>RecFishing_ReportingAreas_allSpp_CE</name>
-  <nativeName>VW_RecFishing_AllSpp_RegionCE</nativeName>
+  <nativeName>RecFishing_ReportingAreas_Allspp_CE</nativeName>
   <namespace>
     <id>NamespaceInfoImpl--492f85e9:17f900e0339:504e</id>
   </namespace>
-  <title>Recreational Fishing reporting block areas (from all species CE data)</title>
+  <title>Recreational Fishing reporting areas: Citizen Science</title>
   <keywords>
     <string>features</string>
     <string>VW_RecFishing_AllSpp_RegionCE</string>

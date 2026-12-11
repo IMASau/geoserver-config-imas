@@ -127,7 +127,7 @@ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
           </PolygonSymbolizer>
         </Rule>
         <Rule>
-          <Title>&gt;90,000 - 150,000</Title>
+          <Title>&gt;90,000 - 200,000</Title>
           <ogc:Filter>
             <ogc:And>
               <ogc:PropertyIsGreaterThan>
@@ -136,7 +136,7 @@ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
               </ogc:PropertyIsGreaterThan>
               <ogc:PropertyIsLessThanOrEqualTo>
                 <ogc:PropertyName>Value</ogc:PropertyName>
-                <ogc:Literal>150000</ogc:Literal>
+                <ogc:Literal>200000</ogc:Literal>
               </ogc:PropertyIsLessThanOrEqualTo>                     
             </ogc:And>
           </ogc:Filter>
@@ -151,11 +151,11 @@ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
           </PolygonSymbolizer>
         </Rule>
         <Rule>
-          <Title>&gt;150,000</Title>
+          <Title>&gt;200,000</Title>
           <ogc:Filter>
             <ogc:PropertyIsGreaterThan>
               <ogc:PropertyName>Value</ogc:PropertyName>
-              <ogc:Literal>150000</ogc:Literal>
+              <ogc:Literal>200000</ogc:Literal>
             </ogc:PropertyIsGreaterThan>  
           </ogc:Filter>
           <PolygonSymbolizer>

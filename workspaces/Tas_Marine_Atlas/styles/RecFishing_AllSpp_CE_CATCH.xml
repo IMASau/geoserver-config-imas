@@ -1,6 +1,6 @@
 <style>
   <id>StyleInfoImpl-76a728da:1a17be69e76:-9d</id>
-  <name>RecFishing_AllSpp_CE_CATCH_number</name>
+  <name>RecFishing_AllSpp_CE_CATCH</name>
   <workspace>
     <id>WorkspaceInfoImpl--492f85e9:17f900e0339:504d</id>
   </workspace>
@@ -8,7 +8,7 @@
   <languageVersion>
     <version>1.0.0</version>
   </languageVersion>
-  <filename>RecFishing_AllSpp_CE_CATCH_number.sld</filename>
+  <filename>RecFishing_AllSpp_CE_CATCH.sld</filename>
   <dateCreated>2026-10-27 05:53:41.713 UTC</dateCreated>
-  <dateModified>2026-10-27 09:15:04.973 UTC</dateModified>
+  <dateModified>2026-12-11 09:17:00.553 UTC</dateModified>
 </style>
