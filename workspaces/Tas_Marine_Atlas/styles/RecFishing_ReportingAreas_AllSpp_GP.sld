@@ -16,7 +16,7 @@
           <Title>North Coast</Title>
           <ogc:Filter xmlns:ogc="http://www.opengis.net/ogc">
             <ogc:PropertyIsEqualTo>
-              <ogc:PropertyName>Region_Code</ogc:PropertyName>
+              <ogc:PropertyName>RegionGP_Code</ogc:PropertyName>
               <ogc:Literal>NC</ogc:Literal>
             </ogc:PropertyIsEqualTo>
           </ogc:Filter>
@@ -35,7 +35,7 @@
           <Title>East Coast</Title>
           <ogc:Filter xmlns:ogc="http://www.opengis.net/ogc">
             <ogc:PropertyIsEqualTo>
-              <ogc:PropertyName>Region_Code</ogc:PropertyName>
+              <ogc:PropertyName>RegionGP_Code</ogc:PropertyName>
               <ogc:Literal>EC</ogc:Literal>
             </ogc:PropertyIsEqualTo>
           </ogc:Filter>
@@ -54,7 +54,7 @@
           <Title>South-east Coast</Title>
           <ogc:Filter xmlns:ogc="http://www.opengis.net/ogc">
             <ogc:PropertyIsEqualTo>
-              <ogc:PropertyName>Region_Code</ogc:PropertyName>
+              <ogc:PropertyName>RegionGP_Code</ogc:PropertyName>
               <ogc:Literal>SEC</ogc:Literal>
             </ogc:PropertyIsEqualTo>
           </ogc:Filter>
@@ -73,7 +73,7 @@
           <Title>West Coast</Title>
           <ogc:Filter xmlns:ogc="http://www.opengis.net/ogc">
             <ogc:PropertyIsEqualTo>
-              <ogc:PropertyName>Region_Code</ogc:PropertyName>
+              <ogc:PropertyName>RegionGP_Code</ogc:PropertyName>
               <ogc:Literal>WC</ogc:Literal>
             </ogc:PropertyIsEqualTo>
           </ogc:Filter>
@@ -91,18 +91,17 @@
         <Rule>
           <TextSymbolizer>
             <Geometry>
-              <ogc:Function name="centroid">
-                <ogc:Function name="envelope">
+              <ogc:Function name="interiorPoint">
                   <ogc:PropertyName>geom</ogc:PropertyName>
-                </ogc:Function>
               </ogc:Function>
             </Geometry> 
             <Label>
-                <ogc:PropertyName>Region_Code</ogc:PropertyName>
+                <ogc:PropertyName>RegionGP_Code</ogc:PropertyName>
             </Label>
             <Font>
               <CssParameter name="font-family">sans-serif</CssParameter>
               <CssParameter name="font-size">12.5</CssParameter>
+              <CssParameter name="font-weight">bold</CssParameter>
             </Font>
             <LabelPlacement>
               <PointPlacement>
@@ -116,7 +115,7 @@
               <Radius>1.5</Radius>
               <Fill>
                 <CssParameter name="fill">#ffffff</CssParameter>
-                <CssParameter name="fill-opacity">0.33</CssParameter>
+                <CssParameter name="fill-opacity">0.4</CssParameter>
               </Fill>
             </Halo>
             <VendorOption name="conflictResolution">false</VendorOption>

@@ -16,7 +16,7 @@
           <Title>North-west Coast</Title>
           <ogc:Filter xmlns:ogc="http://www.opengis.net/ogc">
             <ogc:PropertyIsEqualTo>
-              <ogc:PropertyName>Region_Code</ogc:PropertyName>
+              <ogc:PropertyName>RegionCE_Code</ogc:PropertyName>
               <ogc:Literal>NWC</ogc:Literal>
             </ogc:PropertyIsEqualTo>
           </ogc:Filter>
@@ -35,7 +35,7 @@
           <Title>North-east Coast &amp; Tamar</Title>
           <ogc:Filter xmlns:ogc="http://www.opengis.net/ogc">
             <ogc:PropertyIsEqualTo>
-              <ogc:PropertyName>Region_Code</ogc:PropertyName>
+              <ogc:PropertyName>RegionCE_Code</ogc:PropertyName>
               <ogc:Literal>NECT</ogc:Literal>
             </ogc:PropertyIsEqualTo>
           </ogc:Filter>
@@ -54,7 +54,7 @@
           <Title>Eastern Coast</Title>
           <ogc:Filter xmlns:ogc="http://www.opengis.net/ogc">
             <ogc:PropertyIsEqualTo>
-              <ogc:PropertyName>Region_Code</ogc:PropertyName>
+              <ogc:PropertyName>RegionCE_Code</ogc:PropertyName>
               <ogc:Literal>EC</ogc:Literal>
             </ogc:PropertyIsEqualTo>
           </ogc:Filter>
@@ -73,7 +73,7 @@
           <Title>Central Eastern Coast</Title>
           <ogc:Filter xmlns:ogc="http://www.opengis.net/ogc">
             <ogc:PropertyIsEqualTo>
-              <ogc:PropertyName>Region_Code</ogc:PropertyName>
+              <ogc:PropertyName>RegionCE_Code</ogc:PropertyName>
               <ogc:Literal>CEC</ogc:Literal>
             </ogc:PropertyIsEqualTo>
           </ogc:Filter>
@@ -92,7 +92,7 @@
           <Title>Great Oyster Bay</Title>
           <ogc:Filter xmlns:ogc="http://www.opengis.net/ogc">
             <ogc:PropertyIsEqualTo>
-              <ogc:PropertyName>Region_Code</ogc:PropertyName>
+              <ogc:PropertyName>RegionCE_Code</ogc:PropertyName>
               <ogc:Literal>GOB</ogc:Literal>
             </ogc:PropertyIsEqualTo>
           </ogc:Filter>
@@ -111,7 +111,7 @@
           <Title>Tasman</Title>
           <ogc:Filter xmlns:ogc="http://www.opengis.net/ogc">
             <ogc:PropertyIsEqualTo>
-              <ogc:PropertyName>Region_Code</ogc:PropertyName>
+              <ogc:PropertyName>RegionCE_Code</ogc:PropertyName>
               <ogc:Literal>TAS</ogc:Literal>
             </ogc:PropertyIsEqualTo>
           </ogc:Filter>
@@ -130,7 +130,7 @@
           <Title>Southeastern Coast &amp; d'Entrecasteaux Channel</Title>
           <ogc:Filter xmlns:ogc="http://www.opengis.net/ogc">
             <ogc:PropertyIsEqualTo>
-              <ogc:PropertyName>Region_Code</ogc:PropertyName>
+              <ogc:PropertyName>RegionCE_Code</ogc:PropertyName>
               <ogc:Literal>SECDEC</ogc:Literal>
             </ogc:PropertyIsEqualTo>
           </ogc:Filter>
@@ -149,7 +149,7 @@
           <Title>Frederick-Henry, Norfolk Bay &amp; Derwent</Title>
           <ogc:Filter xmlns:ogc="http://www.opengis.net/ogc">
             <ogc:PropertyIsEqualTo>
-              <ogc:PropertyName>Region_Code</ogc:PropertyName>
+              <ogc:PropertyName>RegionCE_Code</ogc:PropertyName>
               <ogc:Literal>FHNB</ogc:Literal>
             </ogc:PropertyIsEqualTo>
           </ogc:Filter>
@@ -168,7 +168,7 @@
           <Title>West Coast</Title>
           <ogc:Filter xmlns:ogc="http://www.opengis.net/ogc">
             <ogc:PropertyIsEqualTo>
-              <ogc:PropertyName>Region_Code</ogc:PropertyName>
+              <ogc:PropertyName>RegionCE_Code</ogc:PropertyName>
               <ogc:Literal>WC</ogc:Literal>
             </ogc:PropertyIsEqualTo>
           </ogc:Filter>
@@ -193,7 +193,7 @@
               </ogc:Function>
             </Geometry> 
             <Label>
-                <ogc:PropertyName>Region_Code</ogc:PropertyName>
+                <ogc:PropertyName>RegionCE_Code</ogc:PropertyName>
             </Label>
             <Font>
               <CssParameter name="font-family">sans-serif</CssParameter>
