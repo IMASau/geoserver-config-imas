@@ -1,17 +1,18 @@
 <StyledLayerDescriptor version="1.0.0"
+  xsi:schemaLocation="http://www.opengis.net/sld http://schemas.opengis.net/sld/1.0.0/StyledLayerDescriptor.xsd"
+  xmlns="http://www.opengis.net/sld"
+  xmlns:gml="http://www.opengis.net/gml"
+  xmlns:ogc="http://www.opengis.net/ogc"
+  xmlns:xlink="http://www.w3.org/1999/xlink"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
 
-xsi:schemaLocation="http://www.opengis.net/sld http://schemas.opengis.net/sld/1.0.0/StyledLayerDescriptor.xsd"
-xmlns="http://www.opengis.net/sld" 
-xmlns:gml="http://www.opengis.net/gml"
-xmlns:ogc="http://www.opengis.net/ogc"
-xmlns:xlink="http://www.w3.org/1999/xlink"
-xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
   <NamedLayer>
     <Name>Effort (fisher days)</Name>
     <UserStyle>
       <FeatureTypeStyle>
+
         <Rule>
-          <MaxScaleDenominator>5000000</MaxScaleDenominator> <!-- Labels only when zoomed in closer than 5 million -->            
+          <MaxScaleDenominator>5000000</MaxScaleDenominator>
           <TextSymbolizer>
             <Geometry>
               <ogc:Function name="centroid">
@@ -19,9 +20,9 @@ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
                   <ogc:PropertyName>geom</ogc:PropertyName>
                 </ogc:Function>
               </ogc:Function>
-            </Geometry> 
+            </Geometry>
             <Label>
-                <ogc:PropertyName>Region_Code</ogc:PropertyName>
+              <ogc:PropertyName>Region_Code</ogc:PropertyName>
             </Label>
             <Font>
               <CssParameter name="font-family">sans-serif</CssParameter>
@@ -34,7 +35,7 @@ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
                   <AnchorPointY>0.5</AnchorPointY>
                 </AnchorPoint>
               </PointPlacement>
-            </LabelPlacement>              
+            </LabelPlacement>
             <Halo>
               <Radius>1.5</Radius>
               <Fill>
@@ -44,18 +45,18 @@ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
             </Halo>
             <VendorOption name="conflictResolution">false</VendorOption>
             <VendorOption name="partials">true</VendorOption>
-            <VendorOption name="group">true</VendorOption>            
+            <VendorOption name="group">true</VendorOption>
           </TextSymbolizer>
           <VendorOption name="inclusion">mapOnly</VendorOption>
-        </Rule>        
+        </Rule>
 
-      <!-- Rule for pseudo-title -->
-      <Rule>
-        <Title>Effort (fisher days)</Title>
-      </Rule>
-                
+        <!-- Rule for pseudo-title -->
         <Rule>
-          <Title>   0 - 20,000</Title>
+          <Title>Effort (fisher days)</Title>
+        </Rule>
+
+        <Rule>
+          <Title>   0 - 18,000</Title>
           <ogc:Filter>
             <ogc:And>
               <ogc:PropertyIsGreaterThanOrEqualTo>
@@ -64,13 +65,13 @@ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
               </ogc:PropertyIsGreaterThanOrEqualTo>
               <ogc:PropertyIsLessThanOrEqualTo>
                 <ogc:PropertyName>Value</ogc:PropertyName>
-                <ogc:Literal>20000</ogc:Literal>
-              </ogc:PropertyIsLessThanOrEqualTo>                
+                <ogc:Literal>18000</ogc:Literal>
+              </ogc:PropertyIsLessThanOrEqualTo>
             </ogc:And>
           </ogc:Filter>
           <PolygonSymbolizer>
             <Fill>
-              <CssParameter name="fill">#ffffd4</CssParameter>
+              <CssParameter name="fill">#ffffe5</CssParameter>
             </Fill>
             <Stroke>
               <CssParameter name="stroke">#232323</CssParameter>
@@ -78,23 +79,24 @@ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
             </Stroke>
           </PolygonSymbolizer>
         </Rule>
+
         <Rule>
-          <Title>&gt;20,000 - 40,000</Title>
+          <Title>&gt;18,000 - 36,000</Title>
           <ogc:Filter>
             <ogc:And>
               <ogc:PropertyIsGreaterThan>
                 <ogc:PropertyName>Value</ogc:PropertyName>
-                <ogc:Literal>20000</ogc:Literal>
+                <ogc:Literal>18000</ogc:Literal>
               </ogc:PropertyIsGreaterThan>
               <ogc:PropertyIsLessThanOrEqualTo>
                 <ogc:PropertyName>Value</ogc:PropertyName>
-                <ogc:Literal>40000</ogc:Literal>
-              </ogc:PropertyIsLessThanOrEqualTo>                 
+                <ogc:Literal>36000</ogc:Literal>
+              </ogc:PropertyIsLessThanOrEqualTo>
             </ogc:And>
           </ogc:Filter>
           <PolygonSymbolizer>
             <Fill>
-              <CssParameter name="fill">#fed98e</CssParameter>
+              <CssParameter name="fill">#fee3a0</CssParameter>
             </Fill>
             <Stroke>
               <CssParameter name="stroke">#232323</CssParameter>
@@ -102,23 +104,24 @@ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
             </Stroke>
           </PolygonSymbolizer>
         </Rule>
+
         <Rule>
-          <Title>&gt;40,000 - 65,000</Title>
+          <Title>&gt;36,000 - 54,000</Title>
           <ogc:Filter>
             <ogc:And>
               <ogc:PropertyIsGreaterThan>
                 <ogc:PropertyName>Value</ogc:PropertyName>
-                <ogc:Literal>40000</ogc:Literal>
+                <ogc:Literal>36000</ogc:Literal>
               </ogc:PropertyIsGreaterThan>
               <ogc:PropertyIsLessThanOrEqualTo>
                 <ogc:PropertyName>Value</ogc:PropertyName>
-                <ogc:Literal>65000</ogc:Literal>
-              </ogc:PropertyIsLessThanOrEqualTo>                 
+                <ogc:Literal>54000</ogc:Literal>
+              </ogc:PropertyIsLessThanOrEqualTo>
             </ogc:And>
           </ogc:Filter>
           <PolygonSymbolizer>
             <Fill>
-              <CssParameter name="fill">#fe9929</CssParameter>
+              <CssParameter name="fill">#feb44e</CssParameter>
             </Fill>
             <Stroke>
               <CssParameter name="stroke">#232323</CssParameter>
@@ -126,23 +129,24 @@ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
             </Stroke>
           </PolygonSymbolizer>
         </Rule>
+
         <Rule>
-          <Title>&gt;65,000 - 100,000</Title>
+          <Title>&gt;54,000 - 72,000</Title>
           <ogc:Filter>
             <ogc:And>
               <ogc:PropertyIsGreaterThan>
                 <ogc:PropertyName>Value</ogc:PropertyName>
-                <ogc:Literal>65000</ogc:Literal>
+                <ogc:Literal>54000</ogc:Literal>
               </ogc:PropertyIsGreaterThan>
               <ogc:PropertyIsLessThanOrEqualTo>
                 <ogc:PropertyName>Value</ogc:PropertyName>
-                <ogc:Literal>100000</ogc:Literal>
-              </ogc:PropertyIsLessThanOrEqualTo>                    
+                <ogc:Literal>72000</ogc:Literal>
+              </ogc:PropertyIsLessThanOrEqualTo>
             </ogc:And>
           </ogc:Filter>
           <PolygonSymbolizer>
             <Fill>
-              <CssParameter name="fill">#d95f0e</CssParameter>
+              <CssParameter name="fill">#f47c19</CssParameter>
             </Fill>
             <Stroke>
               <CssParameter name="stroke">#232323</CssParameter>
@@ -150,25 +154,51 @@ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
             </Stroke>
           </PolygonSymbolizer>
         </Rule>
+
         <Rule>
-          <Title>&gt;100,000</Title>
+          <Title>&gt;72,000 - 90,000</Title>
+          <ogc:Filter>
+            <ogc:And>
+              <ogc:PropertyIsGreaterThan>
+                <ogc:PropertyName>Value</ogc:PropertyName>
+                <ogc:Literal>72000</ogc:Literal>
+              </ogc:PropertyIsGreaterThan>
+              <ogc:PropertyIsLessThanOrEqualTo>
+                <ogc:PropertyName>Value</ogc:PropertyName>
+                <ogc:Literal>90000</ogc:Literal>
+              </ogc:PropertyIsLessThanOrEqualTo>
+            </ogc:And>
+          </ogc:Filter>
+          <PolygonSymbolizer>
+            <Fill>
+              <CssParameter name="fill">#c44b09</CssParameter>
+            </Fill>
+            <Stroke>
+              <CssParameter name="stroke">#232323</CssParameter>
+              <CssParameter name="stroke-width">1</CssParameter>
+            </Stroke>
+          </PolygonSymbolizer>
+        </Rule>
+
+        <Rule>
+          <Title>&gt;90,000</Title>
           <ogc:Filter>
             <ogc:PropertyIsGreaterThan>
               <ogc:PropertyName>Value</ogc:PropertyName>
-              <ogc:Literal>100000</ogc:Literal>
+              <ogc:Literal>90000</ogc:Literal>
             </ogc:PropertyIsGreaterThan>
           </ogc:Filter>
           <PolygonSymbolizer>
             <Fill>
-              <CssParameter name="fill">#993404</CssParameter>
+              <CssParameter name="fill">#852c04</CssParameter>
             </Fill>
             <Stroke>
               <CssParameter name="stroke">#232323</CssParameter>
               <CssParameter name="stroke-width">1</CssParameter>
             </Stroke>
           </PolygonSymbolizer>
-        </Rule>       
-      
+        </Rule>
+
       </FeatureTypeStyle>
     </UserStyle>
   </NamedLayer>
