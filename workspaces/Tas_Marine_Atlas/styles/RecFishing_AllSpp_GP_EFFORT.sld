@@ -11,45 +11,6 @@
     <UserStyle>
       <FeatureTypeStyle>
 
-        <Rule>
-          <MaxScaleDenominator>5000000</MaxScaleDenominator>
-          <TextSymbolizer>
-            <Geometry>
-              <ogc:Function name="centroid">
-                <ogc:Function name="envelope">
-                  <ogc:PropertyName>geom</ogc:PropertyName>
-                </ogc:Function>
-              </ogc:Function>
-            </Geometry>
-            <Label>
-              <ogc:PropertyName>Region_Code</ogc:PropertyName>
-            </Label>
-            <Font>
-              <CssParameter name="font-family">sans-serif</CssParameter>
-              <CssParameter name="font-size">12</CssParameter>
-            </Font>
-            <LabelPlacement>
-              <PointPlacement>
-                <AnchorPoint>
-                  <AnchorPointX>0.5</AnchorPointX>
-                  <AnchorPointY>0.5</AnchorPointY>
-                </AnchorPoint>
-              </PointPlacement>
-            </LabelPlacement>
-            <Halo>
-              <Radius>1.5</Radius>
-              <Fill>
-                <CssParameter name="fill">#ffffff</CssParameter>
-                <CssParameter name="fill-opacity">0.33</CssParameter>
-              </Fill>
-            </Halo>
-            <VendorOption name="conflictResolution">false</VendorOption>
-            <VendorOption name="partials">true</VendorOption>
-            <VendorOption name="group">true</VendorOption>
-          </TextSymbolizer>
-          <VendorOption name="inclusion">mapOnly</VendorOption>
-        </Rule>
-
         <!-- Rule for pseudo-title -->
         <Rule>
           <Title>Effort (fisher days)</Title>

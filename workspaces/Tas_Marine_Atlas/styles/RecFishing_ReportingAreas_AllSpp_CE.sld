@@ -184,12 +184,12 @@
           </PolygonSymbolizer>
         </Rule>	        
         <Rule>
+          <MaxScaleDenominator>20000000</MaxScaleDenominator>			          
           <TextSymbolizer>
             <Geometry>
-              <ogc:Function name="centroid">
-                <ogc:Function name="envelope">
+              <ogc:Function name="labelPoint">
                   <ogc:PropertyName>geom</ogc:PropertyName>
-                </ogc:Function>
+                  <ogc:Literal>0.0001</ogc:Literal>
               </ogc:Function>
             </Geometry> 
             <Label>
@@ -198,6 +198,7 @@
             <Font>
               <CssParameter name="font-family">sans-serif</CssParameter>
               <CssParameter name="font-size">12.5</CssParameter>
+              <CssParameter name="font-weight">bold</CssParameter>
             </Font>
             <LabelPlacement>
               <PointPlacement>
@@ -211,7 +212,7 @@
               <Radius>1.5</Radius>
               <Fill>
                 <CssParameter name="fill">#ffffff</CssParameter>
-                <CssParameter name="fill-opacity">0.33</CssParameter>
+                <CssParameter name="fill-opacity">0.4</CssParameter>
               </Fill>
             </Halo>
             <VendorOption name="conflictResolution">false</VendorOption>
@@ -219,7 +220,7 @@
             <VendorOption name="group">true</VendorOption>            
           </TextSymbolizer>
           <VendorOption name="inclusion">mapOnly</VendorOption>
-        </Rule>         
+        </Rule>          
       </FeatureTypeStyle>
     </UserStyle>
   </NamedLayer>

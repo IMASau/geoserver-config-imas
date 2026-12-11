@@ -89,10 +89,12 @@
           </PolygonSymbolizer>
         </Rule>	         
         <Rule>
+          <MaxScaleDenominator>20000000</MaxScaleDenominator>			          
           <TextSymbolizer>
             <Geometry>
-              <ogc:Function name="interiorPoint">
+              <ogc:Function name="labelPoint">
                   <ogc:PropertyName>geom</ogc:PropertyName>
+                  <ogc:Literal>0.0001</ogc:Literal>
               </ogc:Function>
             </Geometry> 
             <Label>
