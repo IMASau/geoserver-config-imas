@@ -27,11 +27,7 @@
               <ogc:PropertyIsLessThanOrEqualTo>
                 <ogc:PropertyName>Value</ogc:PropertyName>
                 <ogc:Literal>18000</ogc:Literal>
-              </ogc:PropertyIsLessThanOrEqualTo>
-              <ogc:PropertyIsEqualTo>
-                <ogc:PropertyName>Metric</ogc:PropertyName>
-                <ogc:Literal>Effort</ogc:Literal>
-              </ogc:PropertyIsEqualTo>  
+              </ogc:PropertyIsLessThanOrEqualTo> 
             </ogc:And> 
           </ogc:Filter>
           <PolygonSymbolizer>
@@ -56,11 +52,7 @@
               <ogc:PropertyIsLessThanOrEqualTo>
                 <ogc:PropertyName>Value</ogc:PropertyName>
                 <ogc:Literal>36000</ogc:Literal>
-              </ogc:PropertyIsLessThanOrEqualTo>
-              <ogc:PropertyIsEqualTo>
-                <ogc:PropertyName>Metric</ogc:PropertyName>
-                <ogc:Literal>Effort</ogc:Literal>
-              </ogc:PropertyIsEqualTo>  
+              </ogc:PropertyIsLessThanOrEqualTo> 
             </ogc:And> 
           </ogc:Filter>
           <PolygonSymbolizer>
@@ -86,10 +78,6 @@
                 <ogc:PropertyName>Value</ogc:PropertyName>
                 <ogc:Literal>54000</ogc:Literal>
               </ogc:PropertyIsLessThanOrEqualTo>
-              <ogc:PropertyIsEqualTo>
-                <ogc:PropertyName>Metric</ogc:PropertyName>
-                <ogc:Literal>Effort</ogc:Literal>
-              </ogc:PropertyIsEqualTo>  
             </ogc:And> 
           </ogc:Filter>
           <PolygonSymbolizer>
@@ -115,10 +103,6 @@
                 <ogc:PropertyName>Value</ogc:PropertyName>
                 <ogc:Literal>72000</ogc:Literal>
               </ogc:PropertyIsLessThanOrEqualTo>
-              <ogc:PropertyIsEqualTo>
-                <ogc:PropertyName>Metric</ogc:PropertyName>
-                <ogc:Literal>Effort</ogc:Literal>
-              </ogc:PropertyIsEqualTo>  
             </ogc:And> 
           </ogc:Filter>
           <PolygonSymbolizer>
@@ -144,10 +128,6 @@
                 <ogc:PropertyName>Value</ogc:PropertyName>
                 <ogc:Literal>90000</ogc:Literal>
               </ogc:PropertyIsLessThanOrEqualTo>
-              <ogc:PropertyIsEqualTo>
-                <ogc:PropertyName>Metric</ogc:PropertyName>
-                <ogc:Literal>Effort</ogc:Literal>
-              </ogc:PropertyIsEqualTo>  
             </ogc:And> 
           </ogc:Filter>
           <PolygonSymbolizer>
@@ -164,16 +144,10 @@
         <Rule>
           <Title>&gt;90,000</Title>
           <ogc:Filter>
-            <ogc:And>          
-              <ogc:PropertyIsGreaterThan>
-                <ogc:PropertyName>Value</ogc:PropertyName>
-                <ogc:Literal>90000</ogc:Literal>
-              </ogc:PropertyIsGreaterThan>
-              <ogc:PropertyIsEqualTo>
-                <ogc:PropertyName>Metric</ogc:PropertyName>
-                <ogc:Literal>Effort</ogc:Literal>
-              </ogc:PropertyIsEqualTo>  
-            </ogc:And>             
+            <ogc:PropertyIsGreaterThan>
+              <ogc:PropertyName>Value</ogc:PropertyName>
+              <ogc:Literal>90000</ogc:Literal>
+            </ogc:PropertyIsGreaterThan>
           </ogc:Filter>
           <PolygonSymbolizer>
             <Fill>

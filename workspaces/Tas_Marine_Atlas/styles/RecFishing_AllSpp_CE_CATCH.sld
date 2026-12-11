@@ -28,11 +28,7 @@
               <ogc:PropertyIsLessThanOrEqualTo>
                 <ogc:PropertyName>Value</ogc:PropertyName>
                 <ogc:Literal>5000</ogc:Literal>
-              </ogc:PropertyIsLessThanOrEqualTo>
-              <ogc:PropertyIsEqualTo>
-                <ogc:PropertyName>Metric</ogc:PropertyName>
-                <ogc:Literal>Catch</ogc:Literal>
-              </ogc:PropertyIsEqualTo>                
+              </ogc:PropertyIsLessThanOrEqualTo>            
             </ogc:And>
           </ogc:Filter>
           <PolygonSymbolizer>
@@ -58,11 +54,7 @@
               <ogc:PropertyIsLessThanOrEqualTo>
                 <ogc:PropertyName>Value</ogc:PropertyName>
                 <ogc:Literal>15000</ogc:Literal>
-              </ogc:PropertyIsLessThanOrEqualTo>
-              <ogc:PropertyIsEqualTo>
-                <ogc:PropertyName>Metric</ogc:PropertyName>
-                <ogc:Literal>Catch</ogc:Literal>
-              </ogc:PropertyIsEqualTo>                
+              </ogc:PropertyIsLessThanOrEqualTo>              
             </ogc:And>
           </ogc:Filter>
           <PolygonSymbolizer>
@@ -88,11 +80,7 @@
               <ogc:PropertyIsLessThanOrEqualTo>
                 <ogc:PropertyName>Value</ogc:PropertyName>
                 <ogc:Literal>40000</ogc:Literal>
-              </ogc:PropertyIsLessThanOrEqualTo>
-              <ogc:PropertyIsEqualTo>
-                <ogc:PropertyName>Metric</ogc:PropertyName>
-                <ogc:Literal>Catch</ogc:Literal>
-              </ogc:PropertyIsEqualTo>                
+              </ogc:PropertyIsLessThanOrEqualTo>               
             </ogc:And>
           </ogc:Filter>
           <PolygonSymbolizer>
@@ -117,11 +105,7 @@
               <ogc:PropertyIsLessThanOrEqualTo>
                 <ogc:PropertyName>Value</ogc:PropertyName>
                 <ogc:Literal>100000</ogc:Literal>
-              </ogc:PropertyIsLessThanOrEqualTo>
-              <ogc:PropertyIsEqualTo>
-                <ogc:PropertyName>Metric</ogc:PropertyName>
-                <ogc:Literal>Catch</ogc:Literal>
-              </ogc:PropertyIsEqualTo>                
+              </ogc:PropertyIsLessThanOrEqualTo>             
             </ogc:And>
           </ogc:Filter>
           <PolygonSymbolizer>
@@ -146,11 +130,7 @@
               <ogc:PropertyIsLessThanOrEqualTo>
                 <ogc:PropertyName>Value</ogc:PropertyName>
                 <ogc:Literal>220000</ogc:Literal>
-              </ogc:PropertyIsLessThanOrEqualTo>
-              <ogc:PropertyIsEqualTo>
-                <ogc:PropertyName>Metric</ogc:PropertyName>
-                <ogc:Literal>Catch</ogc:Literal>
-              </ogc:PropertyIsEqualTo>                
+              </ogc:PropertyIsLessThanOrEqualTo>            
             </ogc:And>
           </ogc:Filter>
           <PolygonSymbolizer>
@@ -167,16 +147,10 @@
         <Rule>
           <Title>&gt;220,000</Title>
           <ogc:Filter>
-            <ogc:And>
-              <ogc:PropertyIsGreaterThan>
-                <ogc:PropertyName>Value</ogc:PropertyName>
-                <ogc:Literal>220000</ogc:Literal>
-              </ogc:PropertyIsGreaterThan>
-              <ogc:PropertyIsEqualTo>
-                <ogc:PropertyName>Metric</ogc:PropertyName>
-                <ogc:Literal>Catch</ogc:Literal>
-              </ogc:PropertyIsEqualTo>  
-            </ogc:And>              
+            <ogc:PropertyIsGreaterThan>
+              <ogc:PropertyName>Value</ogc:PropertyName>
+              <ogc:Literal>220000</ogc:Literal>
+            </ogc:PropertyIsGreaterThan>             
           </ogc:Filter>
           <PolygonSymbolizer>
             <Fill>
