@@ -84,7 +84,7 @@
 
       <#-- Region -->
       <h6 style="margin-bottom:9px; font-style:italic; font-weight:normal; letter-spacing:normal; text-transform:none;">
-        GP: ${feature.Region.value}
+        ${feature.Region.value}
       </h6>
 
       <#-- Metric heading -->
