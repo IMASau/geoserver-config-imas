@@ -1,0 +1,16 @@
+<layer>
+  <name>RecFishing_regionCE</name>
+  <id>LayerInfoImpl--49a89775:1a2672da8b2:-592c</id>
+  <type>VECTOR</type>
+  <defaultStyle>
+    <id>StyleInfoImpl-3a80a162:1562b334824:-7ffd</id>
+  </defaultStyle>
+  <resource class="featureType">
+    <id>FeatureTypeInfoImpl--49a89775:1a2672da8b2:-592d</id>
+  </resource>
+  <attribution>
+    <logoWidth>0</logoWidth>
+    <logoHeight>0</logoHeight>
+  </attribution>
+  <dateCreated>2026-12-11 23:35:49.488 UTC</dateCreated>
+</layer>

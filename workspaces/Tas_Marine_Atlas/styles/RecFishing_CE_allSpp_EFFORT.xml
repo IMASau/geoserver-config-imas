@@ -1,6 +1,6 @@
 <style>
   <id>StyleInfoImpl-76a728da:1a17bf72798:1139</id>
-  <name>RecFishing_AllSpp_CE_EFFORT</name>
+  <name>RecFishing_CE_allSpp_EFFORT</name>
   <workspace>
     <id>WorkspaceInfoImpl--492f85e9:17f900e0339:504d</id>
   </workspace>
@@ -8,7 +8,7 @@
   <languageVersion>
     <version>1.0.0</version>
   </languageVersion>
-  <filename>RecFishing_AllSpp_CE_EFFORT.sld</filename>
+  <filename>RecFishing_CE_allSpp_EFFORT.sld</filename>
   <dateCreated>2026-10-27 06:06:44.911 UTC</dateCreated>
-  <dateModified>2026-12-11 22:26:56.569 UTC</dateModified>
+  <dateModified>2026-12-11 23:44:54.557 UTC</dateModified>
 </style>

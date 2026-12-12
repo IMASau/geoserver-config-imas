@@ -1,11 +1,11 @@
 <featureType>
   <id>FeatureTypeInfoImpl-76a728da:1a17b6e775e:-560f</id>
-  <name>RecFishing_allSpp_regionGP</name>
+  <name>RecFishing_regionGP_allSpp_combined</name>
   <nativeName>VW_RecFishing_AllSpp_RegionGP</nativeName>
   <namespace>
     <id>NamespaceInfoImpl--492f85e9:17f900e0339:504e</id>
   </namespace>
-  <title>Recreational Fishing by General Purpose reporting block: Catch &amp; Effort</title>
+  <title>Recreational Fishing by General Purpose reporting block: All species combined</title>
   <keywords>
     <string>features</string>
     <string>VW_RecFishing_AllSpp_RegionGP</string>
@@ -46,6 +46,7 @@
   <simpleConversionEnabled>false</simpleConversionEnabled>
   <internationalTitle/>
   <internationalAbstract/>
+  <cqlFilter>SpeciesGroup = &apos;All taxa combined&apos;</cqlFilter>
   <maxFeatures>0</maxFeatures>
   <numDecimals>0</numDecimals>
   <padWithZeros>false</padWithZeros>
