@@ -30,19 +30,19 @@
     <#-- Catch colours - match SLD -->
     <#if catchRecorded>
 
-      <#if (catch <= 1500)>
+      <#if (catch <= 1000)>
         <#assign catchColour = "#edf8e9">
         <#assign catchTextColour = "#232323">
-      <#elseif (catch <= 4000)>
+      <#elseif (catch <= 2500)>
         <#assign catchColour = "#bce5b5">
         <#assign catchTextColour = "#232323">
-      <#elseif (catch <= 9000)>
+      <#elseif (catch <= 12500)>
         <#assign catchColour = "#83cb83">
         <#assign catchTextColour = "#232323">
-      <#elseif (catch <= 25000)>
+      <#elseif (catch <= 35000)>
         <#assign catchColour = "#48a95d">
         <#assign catchTextColour = "#232323">
-      <#elseif (catch <= 90000)>
+      <#elseif (catch <= 300000)>
         <#assign catchColour = "#1e803c">
         <#assign catchTextColour = "#ffffff">
       <#else>
@@ -73,7 +73,7 @@
       </h6>
 
       <#-- Catch heading -->
-      <div style="margin-bottom:3px; font-size:12px;">
+      <div style="margin-bottom:3px; font-size:11px;">
         Estimated catch
       </div>
 
@@ -100,8 +100,7 @@
       </div>
 
       <#-- Reliability statistics -->
-      <table style="border-collapse:collapse; width:100%; border:none; background:transparent; font-size:11px; line-height:1.3;">
-
+      <table style="border-collapse:collapse; width:100%; border:none; background:transparent; font-size:11px; line-height:1.3; margin-top:2px;">
         <#-- Relative standard error -->
         <tr style="background:transparent;">
           <td style="padding:2px 4px; text-align:left; border:none; background:transparent;" title="Standard error expressed as a percentage of the estimate.">
@@ -153,7 +152,7 @@
       <#-- Reliability warning -->
       <#if highUncertainty || limitedReporting>
 
-        <div style="border-top:1px solid #dddddd; margin-top:5px; padding-top:4px; color:#99600e; font-size:11px; line-height:1.35;">
+        <div style="border-top:1px solid #dddddd; margin-top:6px; padding-top:5px; color:#99600e; font-size:11px; line-height:1.35;">
 
           <b>
             <#if highUncertainty>High uncertainty</#if>

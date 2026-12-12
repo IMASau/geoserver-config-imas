@@ -67,7 +67,7 @@
         </Rule>
 
         <Rule>
-          <Title>&gt;4,000 - 9,000</Title>
+          <Title>&gt;4,000 - 12,500</Title>
           <ogc:Filter>
             <ogc:And>
               <ogc:PropertyIsGreaterThan>
@@ -76,7 +76,7 @@
               </ogc:PropertyIsGreaterThan>
               <ogc:PropertyIsLessThanOrEqualTo>
                 <ogc:PropertyName>Value</ogc:PropertyName>
-                <ogc:Literal>9000</ogc:Literal>
+                <ogc:Literal>12500</ogc:Literal>
               </ogc:PropertyIsLessThanOrEqualTo>              
             </ogc:And>
           </ogc:Filter>
@@ -92,16 +92,16 @@
         </Rule>
 
         <Rule>
-          <Title>&gt;9,000 - 25,000</Title>
+          <Title>&gt;12,500 - 35,000</Title>
           <ogc:Filter>
             <ogc:And>
               <ogc:PropertyIsGreaterThan>
                 <ogc:PropertyName>Value</ogc:PropertyName>
-                <ogc:Literal>9000</ogc:Literal>
+                <ogc:Literal>12500</ogc:Literal>
               </ogc:PropertyIsGreaterThan>
               <ogc:PropertyIsLessThanOrEqualTo>
                 <ogc:PropertyName>Value</ogc:PropertyName>
-                <ogc:Literal>25000</ogc:Literal>
+                <ogc:Literal>35000</ogc:Literal>
               </ogc:PropertyIsLessThanOrEqualTo>            
             </ogc:And>
           </ogc:Filter>
@@ -117,16 +117,16 @@
         </Rule>
 
         <Rule>
-          <Title>&gt;25,000 - 90,000</Title>
+          <Title>&gt;35,000 - 300,000</Title>
           <ogc:Filter>
             <ogc:And>
               <ogc:PropertyIsGreaterThan>
                 <ogc:PropertyName>Value</ogc:PropertyName>
-                <ogc:Literal>25000</ogc:Literal>
+                <ogc:Literal>35000</ogc:Literal>
               </ogc:PropertyIsGreaterThan>
               <ogc:PropertyIsLessThanOrEqualTo>
                 <ogc:PropertyName>Value</ogc:PropertyName>
-                <ogc:Literal>90000</ogc:Literal>
+                <ogc:Literal>300000</ogc:Literal>
               </ogc:PropertyIsLessThanOrEqualTo>              
             </ogc:And>
           </ogc:Filter>
@@ -142,11 +142,11 @@
         </Rule>
 
         <Rule>
-          <Title>&gt;90,000</Title>
+          <Title>&gt;300,000</Title>
           <ogc:Filter>
             <ogc:PropertyIsGreaterThan>
               <ogc:PropertyName>Value</ogc:PropertyName>
-              <ogc:Literal>90000</ogc:Literal>
+              <ogc:Literal>300000</ogc:Literal>
             </ogc:PropertyIsGreaterThan>              
           </ogc:Filter>
           <PolygonSymbolizer>
