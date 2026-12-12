@@ -1,5 +1,5 @@
 <featureType>
-  <id>FeatureTypeInfoImpl-76a728da:1a17b6e775e:-5611</id>
+  <id>FeatureTypeInfoImpl--49a89775:1a2685bdc45:57f</id>
   <name>RecFishing_regionCE_allSpp_combined</name>
   <nativeName>VW_RecFishing_AllSpp_RegionCE</nativeName>
   <namespace>
@@ -21,17 +21,17 @@
   AUTHORITY[&quot;EPSG&quot;,&quot;4326&quot;]]</nativeCRS>
   <srs>EPSG:4326</srs>
   <nativeBoundingBox>
-    <minx>143.58582814415354</minx>
-    <maxx>148.73439222052457</maxx>
-    <miny>-43.92050010119867</miny>
-    <maxy>-39.02352559493022</maxy>
+    <minx>143.58583233229638</minx>
+    <maxx>148.73438368505913</maxx>
+    <miny>-43.92049699583964</miny>
+    <maxy>-39.023581049825566</maxy>
     <crs>EPSG:4326</crs>
   </nativeBoundingBox>
   <latLonBoundingBox>
-    <minx>143.58582814415354</minx>
-    <maxx>148.73439222052457</maxx>
-    <miny>-43.92050010119867</miny>
-    <maxy>-39.02352559493022</maxy>
+    <minx>143.58583233229638</minx>
+    <maxx>148.73438368505913</maxx>
+    <miny>-43.92049699583964</miny>
+    <maxy>-39.023581049825566</maxy>
     <crs>EPSG:4326</crs>
   </latLonBoundingBox>
   <projectionPolicy>FORCE_DECLARED</projectionPolicy>
