@@ -3,15 +3,29 @@
 <#list features as feature>
   <#if (feature_index < 1)>
 
+    <#-- Determine whether data is Catch or Effort -->
+    <#assign metric = (feature.Metric.value)?lower_case>
+
+    <#-- Metric-specific labels -->
+    <#if metric == "catch">
+      <#assign metricHeading = "Estimated catch">
+      <#assign metricUnits = "Individuals">
+      <#assign cautionText = "Interpret catch estimate with caution.">
+    <#elseif metric == "effort">
+      <#assign metricHeading = "Estimated effort">
+      <#assign metricUnits = "Fisher days">
+      <#assign cautionText = "Interpret effort estimate with caution.">
+    </#if>
+
     <#-- Check whether values exist -->
-    <#assign catchRecorded = feature["Value"].value?? && feature["Value"].value?has_content>
-    <#assign seRecorded = feature["SE"].value?? && feature["SE"].value?has_content>
-    <#assign rseRecorded = feature["RSE"].value?? && feature["RSE"].value?has_content>
-    <#assign householdsRecorded = feature["No_HHs"].value?? && feature["No_HHs"].value?has_content>
+    <#assign valueRecorded = ((feature["Value"].value)!"")?has_content>
+    <#assign seRecorded = ((feature["SE"].value)!"")?has_content>
+    <#assign rseRecorded = ((feature["RSE"].value)!"")?has_content>
+    <#assign householdsRecorded = ((feature["No_HHs"].value)!"")?has_content>
 
     <#-- Convert available values to numbers -->
-    <#if catchRecorded>
-      <#assign catch = feature["Value"].value?number>
+    <#if valueRecorded>
+      <#assign estimate = feature["Value"].value?number>
     </#if>
     <#if seRecorded>
       <#assign se = feature["SE"].value?number>
@@ -24,73 +38,97 @@
     </#if>
 
     <#-- Reliability warnings -->
-    <#assign highUncertainty = catchRecorded && rseRecorded && (rse >= 40)>
-    <#assign limitedReporting = catchRecorded && householdsRecorded && (households < 30)>
+    <#assign highUncertainty = valueRecorded && rseRecorded && (rse >= 40)>
+    <#assign limitedReporting = valueRecorded && householdsRecorded && (households < 30)>
+
+    <#-- Default colours for missing data or unknown metric -->
+    <#assign valueColour = "#e6e6e6">
+    <#assign valueTextColour = "#555555">
 
     <#-- Catch colours - match SLD -->
-    <#if catchRecorded>
+    <#if valueRecorded && metric == "catch">
 
-      <#if (catch <= 1000)>
-        <#assign catchColour = "#edf8e9">
-        <#assign catchTextColour = "#232323">
-      <#elseif (catch <= 2500)>
-        <#assign catchColour = "#bce5b5">
-        <#assign catchTextColour = "#232323">
-      <#elseif (catch <= 12500)>
-        <#assign catchColour = "#83cb83">
-        <#assign catchTextColour = "#232323">
-      <#elseif (catch <= 35000)>
-        <#assign catchColour = "#48a95d">
-        <#assign catchTextColour = "#232323">
-      <#elseif (catch <= 300000)>
-        <#assign catchColour = "#1e803c">
-        <#assign catchTextColour = "#ffffff">
+      <#if (estimate <= 1000)>
+        <#assign valueColour = "#edf8e9">
+        <#assign valueTextColour = "#232323">
+      <#elseif (estimate <= 2500)>
+        <#assign valueColour = "#bce5b5">
+        <#assign valueTextColour = "#232323">
+      <#elseif (estimate <= 12500)>
+        <#assign valueColour = "#83cb83">
+        <#assign valueTextColour = "#232323">
+      <#elseif (estimate <= 35000)>
+        <#assign valueColour = "#48a95d">
+        <#assign valueTextColour = "#232323">
+      <#elseif (estimate <= 300000)>
+        <#assign valueColour = "#1e803c">
+        <#assign valueTextColour = "#ffffff">
       <#else>
-        <#assign catchColour = "#004c20">
-        <#assign catchTextColour = "#ffffff">
+        <#assign valueColour = "#004c20">
+        <#assign valueTextColour = "#ffffff">
       </#if>
 
-    <#else>
-      <#assign catchColour = "#e6e6e6">
-      <#assign catchTextColour = "#555555">
+    <#-- Effort colours - match SLD -->
+    <#elseif valueRecorded && metric == "effort">
+
+      <#if (estimate <= 20000)>
+        <#assign valueColour = "#ffffe5">
+        <#assign valueTextColour = "#232323">
+      <#elseif (estimate <= 105000)>
+        <#assign valueColour = "#fee3a0">
+        <#assign valueTextColour = "#232323">
+      <#elseif (estimate <= 120000)>
+        <#assign valueColour = "#feb44e">
+        <#assign valueTextColour = "#232323">
+      <#elseif (estimate <= 155000)>
+        <#assign valueColour = "#f47c19">
+        <#assign valueTextColour = "#232323">
+      <#elseif (estimate <= 200000)>
+        <#assign valueColour = "#c44b09">
+        <#assign valueTextColour = "#ffffff">
+      <#else>
+        <#assign valueColour = "#852c04">
+        <#assign valueTextColour = "#ffffff">
+      </#if>
+
     </#if>
 
     <div class="feature" style="padding:5px; text-align:center; min-width:220px;">
 
       <#-- Species group and season -->
-      <h5 style="margin-bottom:4px; font-size:12px;">
-        ${(feature.SpeciesGroup.value)!""} &middot; ${(feature.Season.value)!""}
+      <h5 style="margin-bottom:3px; font-size:11.5px;">
+        ${feature.SpeciesGroup.value} &middot; ${feature.Season.value?replace("/", "-20")}
       </h5>
 
       <#-- Species common name -->
-      <h6 style="margin-bottom:4px; font-weight:500; font-size:12px; letter-spacing:1.35px; text-transform:none;">
-        ${(feature.Species_common_name.value)!""}
+      <h6 style="margin-bottom:6px; font-weight:500; letter-spacing:1.35px; text-transform:none;">
+        ${feature.Species_common_name.value}
       </h6>
 
       <#-- Region -->
       <h6 style="margin-bottom:9px; font-style:italic; font-weight:normal; letter-spacing:normal; text-transform:none;">
-        ${(feature.Region.value)!""}
+        GP: ${feature.Region.value}
       </h6>
 
-      <#-- Catch heading -->
+      <#-- Metric heading -->
       <div style="margin-bottom:3px; font-size:11px;">
-        Estimated catch
+        ${metricHeading}
       </div>
 
-      <#-- Catch estimate -->
-      <div style="background:${catchColour}; color:${catchTextColour}; padding:5px 10px; margin-bottom:7px; border-radius:6px;">
+      <#-- Estimate -->
+      <div style="background:${valueColour}; color:${valueTextColour}; padding:5px 10px; margin-bottom:7px; border-radius:6px;">
 
-        <#if catchRecorded>
+        <#if valueRecorded>
 
           <div style="font-size:15px; line-height:1.4;">
-            <b>${catch?string("#,##0")}</b>
+            <b>${estimate?string("#,##0")}</b>
             <#if seRecorded>
               <span style="font-size:13px;">&plusmn; ${se?string("#,##0")}</span>
             </#if>
           </div>
 
           <div style="font-size:10px; margin-top:2px;">
-            Individuals<#if seRecorded> (&plusmn; standard error)</#if>
+            ${metricUnits}<#if seRecorded> (&plusmn; standard error)</#if>
           </div>
 
         <#else>
@@ -100,7 +138,8 @@
       </div>
 
       <#-- Reliability statistics -->
-      <table style="border-collapse:collapse; width:100%; border:none; background:transparent; font-size:11px; line-height:1.3; margin-top:2px;">
+      <table style="border-collapse:collapse; width:100%; border:none; background:transparent; font-size:11px; line-height:1.3; margin-top:3px;">
+
         <#-- Relative standard error -->
         <tr style="background:transparent;">
           <td style="padding:2px 4px; text-align:left; border:none; background:transparent;" title="Standard error expressed as a percentage of the estimate.">
@@ -152,7 +191,7 @@
       <#-- Reliability warning -->
       <#if highUncertainty || limitedReporting>
 
-        <div style="border-top:1px solid #dddddd; margin-top:6px; padding-top:5px; color:#99600e; font-size:11px; line-height:1.35;">
+        <div style="border-top:1px solid #dddddd; margin-top:7px; padding-top:5px; color:#99600e; font-size:11px; line-height:1.35;">
 
           <b>
             <#if highUncertainty>High uncertainty</#if>
@@ -160,7 +199,7 @@
             <#if limitedReporting>Limited reporting</#if>
           </b>
 
-          <div style="color:rgba(0,0,0,0.50); font-size:10px;">Interpret this estimate with caution.</div>
+          <div style="color:rgba(0,0,0,0.50); font-size:10px;">${cautionText}</div>
 
         </div>
 
