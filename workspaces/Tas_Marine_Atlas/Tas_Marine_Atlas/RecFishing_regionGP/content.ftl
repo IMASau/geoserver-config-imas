@@ -68,40 +68,17 @@
         <#assign valueTextColour = "#ffffff">
       </#if>
 
-    <#-- Effort colours - match SLD -->
-    <#elseif valueRecorded && metric == "effort">
-
-      <#if (estimate <= 20000)>
-        <#assign valueColour = "#ffffe5">
-        <#assign valueTextColour = "#232323">
-      <#elseif (estimate <= 105000)>
-        <#assign valueColour = "#fee3a0">
-        <#assign valueTextColour = "#232323">
-      <#elseif (estimate <= 120000)>
-        <#assign valueColour = "#feb44e">
-        <#assign valueTextColour = "#232323">
-      <#elseif (estimate <= 155000)>
-        <#assign valueColour = "#f47c19">
-        <#assign valueTextColour = "#232323">
-      <#elseif (estimate <= 200000)>
-        <#assign valueColour = "#c44b09">
-        <#assign valueTextColour = "#ffffff">
-      <#else>
-        <#assign valueColour = "#852c04">
-        <#assign valueTextColour = "#ffffff">
-      </#if>
-
     </#if>
 
     <div class="feature" style="padding:5px; text-align:center; min-width:220px;">
 
       <#-- Species group and season -->
-      <h5 style="margin-bottom:3px; font-size:11.5px;">
+      <h5 style="margin-bottom:2px;">
         ${feature.SpeciesGroup.value} &middot; ${feature.Season.value?replace("/", "-20")}
       </h5>
 
       <#-- Species common name -->
-      <h6 style="margin-bottom:6px; font-weight:500; letter-spacing:1.35px; text-transform:none;">
+      <h6 style="margin-bottom:8px; font-weight:500; letter-spacing:1.35px; text-transform:none;">
         ${feature.Species_common_name.value}
       </h6>
 
@@ -116,7 +93,7 @@
       </div>
 
       <#-- Estimate -->
-      <div style="background:${valueColour}; color:${valueTextColour}; padding:5px 10px; margin-bottom:7px; border-radius:6px;">
+      <div style="background:${valueColour}; color:${valueTextColour}; padding:5px 10px; margin-bottom:6px; border-radius:6px;">
 
         <#if valueRecorded>
 
@@ -138,7 +115,7 @@
       </div>
 
       <#-- Reliability statistics -->
-      <table style="border-collapse:collapse; width:100%; border:none; background:transparent; font-size:11px; line-height:1.3; margin-top:3px;">
+      <table style="border-collapse:collapse; width:100%; border:none; background:transparent; font-size:11px; line-height:1.3; margin-top:5px;">
 
         <#-- Relative standard error -->
         <tr style="background:transparent;">
