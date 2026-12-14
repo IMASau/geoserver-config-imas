@@ -27,35 +27,35 @@
     <table style="width:auto; max-width:100%; border-collapse:collapse; font-size:12px; border:1px solid rgba(70,70,70,0.28);">
 
       <tr>
-        <th style="padding:6px 7px; border:1px solid rgba(70,70,70,0.28); text-transform:none; vertical-align:middle; line-height:1.1; white-space:nowrap; text-align:left; letter-spacing:.1em;">
+        <th style="padding:6px 7px; border:1px solid rgba(70,70,70,0.28); text-transform:none; vertical-align:middle; text-align:center; line-height:1.1; white-space:nowrap; text-align:left; letter-spacing:.1em;">
           Project
         </th>
 
-        <th style="padding:6px 7px; border:1px solid rgba(70,70,70,0.28); text-transform:none; vertical-align:middle; line-height:1.1; white-space:nowrap; text-align:left; letter-spacing:.1em;">
-          Habitat type
+        <th style="padding:6px 7px; border:1px solid rgba(70,70,70,0.28); text-transform:none; vertical-align:middle; text-align:center; line-height:1.1; white-space:nowrap; text-align:left; letter-spacing:.1em;">
+          Habitat Type
         </th>
 
         <th style="padding:6px 7px; border:1px solid rgba(70,70,70,0.28); text-transform:none; vertical-align:middle; line-height:1.1; white-space:nowrap; text-align:left; letter-spacing:.1em;">
-          Restoration species
+          Restoration Species
         </th>
 
         <th style="padding:6px 7px; border:1px solid rgba(70,70,70,0.28); text-transform:none; vertical-align:middle; line-height:1.1; white-space:nowrap; text-align:left; letter-spacing:.1em;">
-          Restoration method
+          Restoration Method
         </th>
 
         <th style="padding:6px 7px; border:1px solid rgba(70,70,70,0.28); text-transform:none; vertical-align:middle; line-height:1.1; white-space:nowrap; text-align:left; letter-spacing:.1em;">
           Location
         </th>
 
-        <th style="padding:6px 7px; border:1px solid rgba(70,70,70,0.28); text-transform:none; vertical-align:middle; line-height:1.1; white-space:nowrap; text-align:left; letter-spacing:.1em;">
-          Start date
+        <th style="padding:6px 7px; border:1px solid rgba(70,70,70,0.28); text-transform:none; vertical-align:middle; text-align:center; line-height:1.1; white-space:nowrap; text-align:left; letter-spacing:.1em;">
+          Start Year
         </th>
       </tr>
 
       <#list projectRows as row>
 
         <tr>
-          <td style="padding:5px 7px; border:1px solid rgba(70,70,70,0.28); white-space:nowrap;">
+          <td style="padding:5px 7px; border:1px solid rgba(70,70,70,0.28); white-space:nowrap; text-align:center;">
             <#if row.Project_URL == "n/a">
               <b>${row.Project_ID}</b>
             <#else>
@@ -63,7 +63,7 @@
             </#if>
           </td>
 
-          <td style="padding:5px 7px; border:1px solid rgba(70,70,70,0.28); white-space:nowrap;">
+          <td style="padding:5px 7px; border:1px solid rgba(70,70,70,0.28); white-space:nowrap; text-align:center;">
             ${row.Habitat_type}
           </td>
 
@@ -79,7 +79,7 @@
             ${row.Location} (${row.Country})
           </td>
 
-          <td style="padding:5px 7px; border:1px solid rgba(70,70,70,0.28); white-space:nowrap;">
+          <td style="padding:5px 7px; border:1px solid rgba(70,70,70,0.28); white-space:nowrap; text-align:center;">
             <#if row.Project_Work_Start == "Not reported">
               <span style="font-style:italic; font-size:95%; color:#666;">${row.Project_Work_Start}</span>
             <#else>
