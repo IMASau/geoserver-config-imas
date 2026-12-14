@@ -1,11 +1,11 @@
 <featureType>
   <id>FeatureTypeInfoImpl--59961f48:1779da278e0:-5ae7</id>
-  <name>NESP_E5_ACRN_projects</name>
-  <nativeName>NESP_E5_ACRN_projects</nativeName>
+  <name>MB_E5_ACRN_project_database</name>
+  <nativeName>NESP_MB_E5_ACRN_projects</nativeName>
   <namespace>
     <id>NamespaceInfoImpl--3a9062c2:158f6d056c9:-3ecf</id>
   </namespace>
-  <title>Australasian Coastal Restoration Network database (NESP MB E5)</title>
+  <title>NESP MB Project E5 - Australasian Coastal Restoration Network database</title>
   <abstract>This layer shows the location of coastal and marine restoration projects contributed through the Australasian Coastal Restoration Network (https://www.acrn.org.au). Projects are styled by the primary habitat type being restored, including seagrass, saltmarsh, coastal wetlands, coral and shellfish reefs, mangroves and kelp forests.&#xd;
 &#xd;
 The layer highlights restoration activity across the region and supports knowledge sharing among practitioners, researchers, managers and communities working to restore coastal ecosystems and the ecosystem services they provide.&#xd;
@@ -48,6 +48,8 @@ This layer represents a static snapshot of the ACRN database from March 2020, fo
     <id>DataStoreInfoImpl--3a9062c2:158f6d056c9:-3ecd</id>
   </store>
   <serviceConfiguration>false</serviceConfiguration>
+  <internationalTitle/>
+  <internationalAbstract/>
   <maxFeatures>0</maxFeatures>
   <numDecimals>0</numDecimals>
   <padWithZeros>false</padWithZeros>
