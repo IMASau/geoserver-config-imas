@@ -93,7 +93,7 @@
     top: 0;
     z-index: 2;
 
-    padding: 6px 7px;
+    padding: 9px 7px;
     font-size: 10.5px;
     font-weight: 600;
     text-transform: none;
@@ -103,7 +103,7 @@
     white-space: nowrap;
     letter-spacing: .1em;
 
-    background: #e9ebed;
+    background: #b7d1f8;
 
     border: none !important;
     border-right: 1px solid #d4d7da !important;
