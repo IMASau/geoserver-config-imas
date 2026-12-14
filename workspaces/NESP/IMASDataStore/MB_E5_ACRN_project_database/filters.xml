@@ -1,7 +1,7 @@
 <?xml version="1.0"?>
 <filters>
     <filter>
-        <name>Habitat_type</name>
+        <name>Habitat_Type</name>
         <type>string</type>
         <label>Restored Habitat Type</label>
         <visualised>true</visualised>

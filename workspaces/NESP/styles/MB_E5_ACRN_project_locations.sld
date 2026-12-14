@@ -27,7 +27,7 @@
           <MinScaleDenominator>4000000</MinScaleDenominator>
           <ogc:Filter>
             <ogc:PropertyIsEqualTo>
-              <ogc:PropertyName>Habitat_type</ogc:PropertyName>
+              <ogc:PropertyName>Habitat_Type</ogc:PropertyName>
               <ogc:Literal>Coral</ogc:Literal>
             </ogc:PropertyIsEqualTo>
           </ogc:Filter>
@@ -100,7 +100,7 @@
           <MinScaleDenominator>4000000</MinScaleDenominator>
           <ogc:Filter>
             <ogc:PropertyIsEqualTo>
-              <ogc:PropertyName>Habitat_type</ogc:PropertyName>
+              <ogc:PropertyName>Habitat_Type</ogc:PropertyName>
               <ogc:Literal>Estuary</ogc:Literal>
             </ogc:PropertyIsEqualTo>
           </ogc:Filter>
@@ -173,7 +173,7 @@
           <MinScaleDenominator>4000000</MinScaleDenominator>
           <ogc:Filter>
             <ogc:PropertyIsEqualTo>
-              <ogc:PropertyName>Habitat_type</ogc:PropertyName>
+              <ogc:PropertyName>Habitat_Type</ogc:PropertyName>
               <ogc:Literal>Kelp</ogc:Literal>
             </ogc:PropertyIsEqualTo>
           </ogc:Filter>
@@ -246,7 +246,7 @@
           <MinScaleDenominator>4000000</MinScaleDenominator>
           <ogc:Filter>
             <ogc:PropertyIsEqualTo>
-              <ogc:PropertyName>Habitat_type</ogc:PropertyName>
+              <ogc:PropertyName>Habitat_Type</ogc:PropertyName>
               <ogc:Literal>Mangrove</ogc:Literal>
             </ogc:PropertyIsEqualTo>
           </ogc:Filter>
@@ -319,7 +319,7 @@
           <MinScaleDenominator>4000000</MinScaleDenominator>
           <ogc:Filter>
             <ogc:PropertyIsEqualTo>
-              <ogc:PropertyName>Habitat_type</ogc:PropertyName>
+              <ogc:PropertyName>Habitat_Type</ogc:PropertyName>
               <ogc:Literal>Saltmarsh</ogc:Literal>
             </ogc:PropertyIsEqualTo>
           </ogc:Filter>
@@ -392,7 +392,7 @@
           <MinScaleDenominator>4000000</MinScaleDenominator>
           <ogc:Filter>
             <ogc:PropertyIsEqualTo>
-              <ogc:PropertyName>Habitat_type</ogc:PropertyName>
+              <ogc:PropertyName>Habitat_Type</ogc:PropertyName>
               <ogc:Literal>Seagrass</ogc:Literal>
             </ogc:PropertyIsEqualTo>
           </ogc:Filter>
@@ -465,7 +465,7 @@
           <MinScaleDenominator>4000000</MinScaleDenominator>
           <ogc:Filter>
             <ogc:PropertyIsEqualTo>
-              <ogc:PropertyName>Habitat_type</ogc:PropertyName>
+              <ogc:PropertyName>Habitat_Type</ogc:PropertyName>
               <ogc:Literal>Shellfish Reef</ogc:Literal>
             </ogc:PropertyIsEqualTo>
           </ogc:Filter>
@@ -538,7 +538,7 @@
           <MinScaleDenominator>4000000</MinScaleDenominator>
           <ogc:Filter>
             <ogc:PropertyIsEqualTo>
-              <ogc:PropertyName>Habitat_type</ogc:PropertyName>
+              <ogc:PropertyName>Habitat_Type</ogc:PropertyName>
               <ogc:Literal>Wetlands</ogc:Literal>
             </ogc:PropertyIsEqualTo>
           </ogc:Filter>
@@ -614,7 +614,7 @@
           <MaxScaleDenominator>4000000</MaxScaleDenominator>
           <ogc:Filter>
             <ogc:PropertyIsEqualTo>
-              <ogc:PropertyName>Habitat_type</ogc:PropertyName>
+              <ogc:PropertyName>Habitat_Type</ogc:PropertyName>
               <ogc:Literal>Coral</ogc:Literal>
             </ogc:PropertyIsEqualTo>
           </ogc:Filter>
@@ -687,7 +687,7 @@
           <MaxScaleDenominator>4000000</MaxScaleDenominator>
           <ogc:Filter>
             <ogc:PropertyIsEqualTo>
-              <ogc:PropertyName>Habitat_type</ogc:PropertyName>
+              <ogc:PropertyName>Habitat_Type</ogc:PropertyName>
               <ogc:Literal>Estuary</ogc:Literal>
             </ogc:PropertyIsEqualTo>
           </ogc:Filter>
@@ -760,7 +760,7 @@
           <MaxScaleDenominator>4000000</MaxScaleDenominator>
           <ogc:Filter>
             <ogc:PropertyIsEqualTo>
-              <ogc:PropertyName>Habitat_type</ogc:PropertyName>
+              <ogc:PropertyName>Habitat_Type</ogc:PropertyName>
               <ogc:Literal>Kelp</ogc:Literal>
             </ogc:PropertyIsEqualTo>
           </ogc:Filter>
@@ -833,7 +833,7 @@
           <MaxScaleDenominator>4000000</MaxScaleDenominator>
           <ogc:Filter>
             <ogc:PropertyIsEqualTo>
-              <ogc:PropertyName>Habitat_type</ogc:PropertyName>
+              <ogc:PropertyName>Habitat_Type</ogc:PropertyName>
               <ogc:Literal>Mangrove</ogc:Literal>
             </ogc:PropertyIsEqualTo>
           </ogc:Filter>
@@ -906,7 +906,7 @@
           <MaxScaleDenominator>4000000</MaxScaleDenominator>
           <ogc:Filter>
             <ogc:PropertyIsEqualTo>
-              <ogc:PropertyName>Habitat_type</ogc:PropertyName>
+              <ogc:PropertyName>Habitat_Type</ogc:PropertyName>
               <ogc:Literal>Saltmarsh</ogc:Literal>
             </ogc:PropertyIsEqualTo>
           </ogc:Filter>
@@ -979,7 +979,7 @@
           <MaxScaleDenominator>4000000</MaxScaleDenominator>
           <ogc:Filter>
             <ogc:PropertyIsEqualTo>
-              <ogc:PropertyName>Habitat_type</ogc:PropertyName>
+              <ogc:PropertyName>Habitat_Type</ogc:PropertyName>
               <ogc:Literal>Seagrass</ogc:Literal>
             </ogc:PropertyIsEqualTo>
           </ogc:Filter>
@@ -1052,7 +1052,7 @@
           <MaxScaleDenominator>4000000</MaxScaleDenominator>
           <ogc:Filter>
             <ogc:PropertyIsEqualTo>
-              <ogc:PropertyName>Habitat_type</ogc:PropertyName>
+              <ogc:PropertyName>Habitat_Type</ogc:PropertyName>
               <ogc:Literal>Shellfish Reef</ogc:Literal>
             </ogc:PropertyIsEqualTo>
           </ogc:Filter>
@@ -1125,7 +1125,7 @@
           <MaxScaleDenominator>4000000</MaxScaleDenominator>
           <ogc:Filter>
             <ogc:PropertyIsEqualTo>
-              <ogc:PropertyName>Habitat_type</ogc:PropertyName>
+              <ogc:PropertyName>Habitat_Type</ogc:PropertyName>
               <ogc:Literal>Wetlands</ogc:Literal>
             </ogc:PropertyIsEqualTo>
           </ogc:Filter>
@@ -1193,7 +1193,7 @@
           <VendorOption name="inclusion">mapOnly</VendorOption>
         </Rule>
 
-        <VendorOption name="sortBy">Habitat_type A</VendorOption>
+        <VendorOption name="sortBy">Habitat_Type A</VendorOption>
 
       </FeatureTypeStyle>
     </UserStyle>
