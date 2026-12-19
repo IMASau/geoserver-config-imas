@@ -1,14 +1,14 @@
 <featureType>
   <id>FeatureTypeInfoImpl-76a728da:1a1d2f2d834:3fa6</id>
   <name>benthic_macrofauna_presence</name>
-  <nativeName>VW_BMF_abundance_current</nativeName>
+  <nativeName>VW_BMF_abundance_final</nativeName>
   <namespace>
     <id>NamespaceInfoImpl-513dc49c:1562676d393:-5689</id>
   </namespace>
   <title>Benthic Macrofauna database: full presence data</title>
   <keywords>
     <string>features</string>
-    <string>VW_BMF_abundance</string>
+    <string>VW_BMF_abundance_final</string>
   </keywords>
   <nativeCRS>GEOGCS[&quot;WGS 84&quot;, 
   DATUM[&quot;World Geodetic System 1984&quot;, 
