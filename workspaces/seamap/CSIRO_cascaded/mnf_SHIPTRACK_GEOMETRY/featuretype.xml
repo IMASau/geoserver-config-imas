@@ -39,7 +39,7 @@ See https://www.marine.csiro.au/data/underway for current MNF voyages. Data is r
     <crs>EPSG:4326</crs>
   </latLonBoundingBox>
   <projectionPolicy>FORCE_DECLARED</projectionPolicy>
-  <enabled>true</enabled>
+  <enabled>false</enabled>
   <metadata>
     <entry key="cachingEnabled">false</entry>
   </metadata>

@@ -3,7 +3,7 @@
   <name>CSIRO_cascaded</name>
   <description>WFS cascade of CSIRO GeoSever</description>
   <type>Web Feature Server (NG)</type>
-  <enabled>true</enabled>
+  <enabled>false</enabled>
   <workspace>
     <id>WorkspaceInfoImpl-513dc49c:1562676d393:-568a</id>
   </workspace>
