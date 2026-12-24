@@ -21,16 +21,16 @@
   AUTHORITY[&quot;EPSG&quot;,&quot;4326&quot;]]</nativeCRS>
   <srs>EPSG:4326</srs>
   <nativeBoundingBox>
-    <minx>115.29737829405238</minx>
+    <minx>115.12351769752959</minx>
     <maxx>159.200303184006</maxx>
-    <miny>-40.81333411626666</miny>
+    <miny>-43.38141486762828</miny>
     <maxy>-10.298683094026334</maxy>
     <crs>EPSG:4326</crs>
   </nativeBoundingBox>
   <latLonBoundingBox>
-    <minx>115.29737829405238</minx>
+    <minx>115.12351769752959</minx>
     <maxx>159.200303184006</maxx>
-    <miny>-40.81333411626666</miny>
+    <miny>-43.38141486762828</miny>
     <maxy>-10.298683094026334</maxy>
     <crs>EPSG:4326</crs>
   </latLonBoundingBox>
